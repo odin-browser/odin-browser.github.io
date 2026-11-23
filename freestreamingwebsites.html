@@ -142,64 +142,61 @@
         // siteData — reordered by user device distribution per country
         // + missing high-traffic links added (cuevana3i.bid, cinemana, etc.)
         // ============================================================
-        const siteData = {
+                const siteData = {
             "Sport": [
-                { name: `Fútbol Libre TV HD`, url: `https://futbollibretvhd.org/`, desc: `` }, /* 6,365v/1,920u */
-                { name: `Pelota Libre`, url: `https://pelotalibre.la/`, desc: `` }, /* 1,570v/430u 9/9 新增 */
-                { name: `Pirlo TV`, url: `https://pirlotv.la/`, desc: `` }, /* 477v/165u */
-                { name: `Yassir TV`, url: `https://yassirtv.com/`, desc: `` }, /* 346v/165u */
-                { name: `EpicSports ES`, url: `https://es.epicsportss.com/`, desc: `` }, /* 450v/155u 9/9 换域名 */
-                { name: `Fútbol Libre TV SX`, url: `https://futbollibretv.sx/`, desc: `` }, /* 402v/131u 9/9 新增 */
-                { name: `Rojadirectaa`, url: `https://rojadirectaa.net/`, desc: `` }, /* 2,451v 10.7 */
-                { name: `Tarjeta Roja`, url: `https://tarjetaroja.st/`, desc: `` }, /* 6,030v/1,403u MX/CO/AR 11.9 换域 */
-                { name: `Pelota Libre TV`, url: `https://pelotaalibre.la/`, desc: `` }, /* 172v/128u */
-                { name: `Fútbol para Todos`, url: `https://futbolparatodos.sx/`, desc: `` }, /* 231v/72u */
-                { name: `Sporticos`, url: `https://sporticos.com/es/futbol-libre-tv`, desc: `` }, /* 164v/67u */
-                { name: `StreamsEast MX`, url: `https://streamseast.mx/`, desc: `` }, /* 94v/56u */
-                { name: `Camel Live – Free Football Live Streaming`, url: `https://www.camel1.tv/`, desc: `` }, /* 142v/52u */
-                { name: `ESPN`, url: `https://www.espn.com/`, desc: `` }, /* 81v/52u */
-                { name: `CrackStreams`, url: `https://crackstreams.mx/`, desc: `` }, /* 79v/45u */
-                { name: `Yalla Shoot`, url: `https://yalla-shoot-lives.com/`, desc: `` }, /* Arabic football */
-                { name: `Koora Live`, url: `https://kooratv.club/`, desc: `` }, /* Arabic football */
+                { name: `Fútbol Libre TV HD`, url: `https://futbollibretvhd.org/`, desc: `` },
+                { name: `Pirlo TV`, url: `https://pirlotv.la/`, desc: `` },
+                { name: `Yassir TV`, url: `https://yassirtv.com/`, desc: `` },
+                { name: `Rojadirectaa`, url: `https://rojadirectaa.net/`, desc: `` },
+                { name: `Tarjeta Roja`, url: `https://tarjetaroja.st/`, desc: `` },
+                { name: `Sporticos`, url: `https://sporticos.com/es/futbol-libre-tv`, desc: `` },
+                { name: `StreamsEast MX`, url: `https://streamseast.mx/`, desc: `` },
+                { name: `Camel Live – Free Football Live Streaming`, url: `https://www.camel1.tv/`, desc: `` },
+                { name: `CrackStreams`, url: `https://crackstreams.mx/`, desc: `` },
+                { name: `Yalla Shoot`, url: `https://yalla-shoot-lives.com/`, desc: `` },
+                { name: `Koora Live`, url: `https://kooratv.club/`, desc: `` },
                 { name: `808fubo28`, url: `https://808fubo28.com/`, desc: `` },
-            
-                { name: `Fútbol Libre Full HD`, url: `https://futbollibrefullhd.org/`, desc: `` }, /* 13,730v/3,050u 全球最大缺口 */
-                { name: `MyBuffStreams`, url: `https://mybuffstreams.plus/`, desc: `` }, /* 2,940v/699u US/CA */
-                { name: `StreamEast Top`, url: `https://thestreameast.top/`, desc: `` }, /* 2,054v/404u */
-                { name: `ISportSurge`, url: `https://isportsurge.ws/`, desc: `` }, /* 1,111v/231u */
-                { name: `MethStreams`, url: `https://methstreams.gs/`, desc: `` }, /* 518v/180u */
-                { name: `NFLBite`, url: `https://nflbite.is/`, desc: `` }, /* 394v/117u */
-                { name: `Roja Directa TV Plus`, url: `https://rojadirectatvplus.com/`, desc: `` }, /* 1,529v/297u AR/MX/PE */
-                { name: `LibreFútbol VIP`, url: `https://librefutbol.vip/`, desc: `` }, /* 584v/114u AR/PE */
-                { name: `Tarjeta Roja TV`, url: `https://tarjetarojatv.la/`, desc: `` }, /* 335v/87u */
-                { name: `Tarjeta Roja Tax`, url: `https://tarjetaroja.tax/`, desc: `` }, /* 313v/112u */
-                { name: `Yallah Shooot`, url: `https://yallah-shooot.com/`, desc: `` }, /* 158v/48u DZ */
-            
-                { name: `Kooora`, url: `https://www.kooora.com/كرة-القدم/مباريات-اليوم`, desc: `` }, /* 320 visits, 58 users */
-                { name: `Elkooraonline`, url: `https://elkooraonline.online/`, desc: `` }, /* 237 visits, 47 users */
-                { name: `Koora`, url: `https://koora.win/`, desc: `` }, /* 235 visits, 15 users */
-                { name: `Futbolparatodos`, url: `https://futbolparatodos.quest/`, desc: `` }, /* 384 visits, 76 users */
-                { name: `Rojadirecta`, url: `https://rojadirecta.st/`, desc: `` }, /* 323 visits, 98 users */
-                { name: `Futbolparapobres`, url: `https://futbolparapobres.quest/`, desc: `` }, /* 319 visits, 57 users */
-                { name: `Fútbol Libre Play`, url: `https://futbollibregol.org/`, desc: `` }, /* 21,758v/3,736u AR/MX/CO */
-                { name: `Fútbol Libre Perú`, url: `https://futbollibresgol.pe/`, desc: `` }, /* 12,915v/2,140u PE */
-                { name: `Fútbol Vivo`, url: `https://futbolvivo.tv/`, desc: `` }, /* 2,504v/990u AR/CO/CL */
+                { name: `MyBuffStreams`, url: `https://mybuffstreams.plus/`, desc: `` },
+                { name: `StreamEast Top`, url: `https://thestreameast.top/`, desc: `` },
+                { name: `ISportSurge`, url: `https://isportsurge.ws/`, desc: `` },
+                { name: `MethStreams`, url: `https://methstreams.gs/`, desc: `` },
+                { name: `NFLBite`, url: `https://nflbite.is/`, desc: `` },
+                { name: `Tarjeta Roja Tax`, url: `https://tarjetaroja.tax/`, desc: `` },
+                { name: `Yallah Shooot`, url: `https://yallah-shooot.com/`, desc: `` },
+                { name: `Kooora`, url: `https://www.kooora.com/كرة-القدم/مباريات-اليوم`, desc: `` },
+                { name: `Elkooraonline`, url: `https://elkooraonline.online/`, desc: `` },
+                { name: `Koora`, url: `https://koora.win/`, desc: `` },
+                { name: `Futbolparatodos`, url: `https://futbolparatodos.quest/`, desc: `` },
+                { name: `Rojadirecta`, url: `https://rojadirecta.st/`, desc: `` },
+                { name: `Futbolparapobres`, url: `https://futbolparapobres.quest/`, desc: `` },
+                { name: `Fútbol Libre Play`, url: `https://futbollibregol.org/`, desc: `` },
+                { name: `Fútbol Libre Perú`, url: `https://futbollibresgol.pe/`, desc: `` },
+                { name: `Fútbol Vivo`, url: `https://futbolvivo.tv/`, desc: `` },
+                { name: `Fútbol Libre`, url: `https://futbol-libre.app/`, desc: `` }, /* 11/23 新增 1,858u */
+                { name: `Fútbol Libre TV Gol`, url: `https://futbollibretvgol.org/`, desc: `` }, /* 11/23 新增 1,746u */
+                { name: `Pelota Libre SX`, url: `https://pelotalibre.sx/`, desc: `` }, /* 11/23 新增 1,421u */
+                { name: `Fútbol En Vivo`, url: `https://futbolenvivo.top/`, desc: `` }, /* 11/23 新增 851u */
+                { name: `Fútbol Vivo Online`, url: `https://futbolvivo.online/`, desc: `` }, /* 11/23 新增 810u */
+                { name: `EpicSports`, url: `https://epic-sports.blog/`, desc: `` }, /* 11/23 新增 388u */
+                { name: `Roja Directa TV Mas`, url: `https://rojadirectatvmas.net/`, desc: `` }, /* 11/23 新增 640u */
+                { name: `ESPN`, url: `https://www.espn.com/`, desc: `` }, /* 正版保留 16u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Global": [
-                { name: `123Movies Free`, url: `https://ww8.123moviesfree.net/`, desc: `` }, /* 6,286 visits */
+                { name: `123Movies Free`, url: `https://ww8.123moviesfree.net/`, desc: `` },
                 { name: `StreamEX`, url: `https://streamex.sh/`, desc: `` },
-                { name: `Flixtor`, url: `https://flixtor.to/donate`, desc: `` }, /* 4,499 visits */
-                { name: `LookMovie2`, url: `https://lookmovie2.to/`, desc: `` }, /* 3,514 visits */
+                { name: `Flixtor`, url: `https://flixtor.to/`, desc: `` }, /* 11/23 修正直达页 0u */
+                { name: `LookMovie2`, url: `https://lookmovie2.to/`, desc: `` },
                 { name: `Rezka`, url: `https://rezka.ag/`, desc: `` },
-                { name: `123HD`, url: `https://www.123-hdc.com/`, desc: `` }, /* 724v TH 别名统一 */
-                { name: `TheMovieBox`, url: `https://themoviebox.xyz/`, desc: `` }, /* 667 visits */
-                { name: `MovieBox`, url: `https://movieboxhd.net/`, desc: `` }, /* 471 visits */
-                { name: `KissKH`, url: `https://kisskh.do/`, desc: `` }, /* 414 visits */
+                { name: `123HD`, url: `https://www.123-hdc.com/`, desc: `` },
+                { name: `TheMovieBox`, url: `https://themoviebox.xyz/`, desc: `` },
+                { name: `MovieBox`, url: `https://movieboxhd.net/`, desc: `` },
+                { name: `KissKH`, url: `https://kisskh.do/`, desc: `` },
                 { name: `d21`, url: `https://d21.team/`, desc: `` },
-                { name: `MyD21`, url: `https://myd21.com/`, desc: `` }, /* 4,061v 10.7 */
+                { name: `MyD21`, url: `https://myd21.com/`, desc: `` },
                 { name: `xuperapk`, url: `https://xuperapk.tv/`, desc: `` },
-                { name: `5movierulz`, url: `https://www.5movierulz.supplies/`, desc: `` }, /* 67,897v/13,336u IN 全别名跳转 */
-                { name: `TamilGun`, url: `https://tamilgun.now/`, desc: `` }, /* 2,148 visits */
+                { name: `5movierulz`, url: `https://www.5movierulz.supplies/`, desc: `` },
+                { name: `TamilGun`, url: `https://tamilgun.now/`, desc: `` },
                 { name: `Flixtor LI`, url: `https://flixtor.li/`, desc: `` },
                 { name: `TamilDhool`, url: `https://tamildhool.tech/`, desc: `` },
                 { name: `FMovies`, url: `https://fmoviess.org/`, desc: `` },
@@ -207,31 +204,22 @@
                 { name: `FreeTubeSpot`, url: `https://freetubespot.com/`, desc: `` },
                 { name: `netmirror`, url: `https://netmirror.center/`, desc: `` },
                 { name: `fullhdfilmizlesene`, url: `https://www.fullhdfilmizlesene.now/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Disney+`, url: `https://www.disneyplus.com`, desc: `` },
-                { name: `Tubi TV`, url: `https://tubitv.com/`, desc: `Tubi: Watch Free Movies and TV Shows Online` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` },
-                { name: `Hulu`, url: `https://www.hulu.com`, desc: `` }
-            ,
-                { name: `AnimeSalt`, url: `https://animesalt.cx/`, desc: `` }, /* 694v/228u IN/BD */
+                { name: `AnimeSalt`, url: `https://animesalt.cx/`, desc: `` },
                 { name: `Anikoto`, url: `https://anikoto.cz/home`, desc: `` },
-                { name: `CineJoy PK`, url: `https://cinejoy.pk/`, desc: `` }, /* 1,008v/337u */
-                { name: `GoSeries4K`, url: `https://goseries4k.com/`, desc: `` }, /* 345v/118u TH */
-            
-                { name: `Kisskh`, url: `https://kisskh.co/`, desc: `` }, /* 258 visits, 44 users */
-
-                { name: `Topcinema`, url: `https://topcinema.io/movies/`, desc: `` }, /* 336 visits, 43 users */
-                { name: `Rezka`, url: `https://rezka.fi/`, desc: `` }, /* 304 visits, 39 users */
-],
+                { name: `CineJoy PK`, url: `https://cinejoy.pk/`, desc: `` },
+                { name: `GoSeries4K`, url: `https://goseries4k.com/`, desc: `` },
+                { name: `Topcinema`, url: `https://topcinema.io/movies/`, desc: `` },
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 64,998u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 1,989u */
+            ],
             "Streaming Site Guide": [
                 { name: `FMHY Movies / TV / Anime`, url: `https://fmhy.net/videopiracyguide`, desc: `Stream Videos, Download Videos, Torrent Videos` },
             ],
             "English": [
-                { name: `123Movies Free`, url: `https://ww8.123moviesfree.net/`, desc: `` }, /* 6,286 visits */
-                { name: `Flixtor`, url: `https://flixtor.to/donate`, desc: `` }, /* 4,499 visits */
-                { name: `Look Movie`, url: `https://www.lookmovie2.to/`, desc: `` }, /* 3,514 visits */
-                { name: `MovieBox`, url: `https://movieboxhd.net/`, desc: `` }, /* 471 visits */
+                { name: `123Movies Free`, url: `https://ww8.123moviesfree.net/`, desc: `` },
+                { name: `Flixtor`, url: `https://flixtor.to/`, desc: `` }, /* 11/23 修正直达页 0u */
+                { name: `Look Movie`, url: `https://www.lookmovie2.to/`, desc: `` },
+                { name: `MovieBox`, url: `https://movieboxhd.net/`, desc: `` },
                 { name: `FMovies`, url: `https://fmoviess.org/`, desc: `` },
                 { name: `Goojara`, url: `https://ww1.goojara.to/`, desc: `` },
                 { name: `HDToday`, url: `https://hdtodaytv.vip/`, desc: `` },
@@ -239,83 +227,79 @@
                 { name: `FMHY`, url: `https://fmhy.net/`, desc: `` },
                 { name: `SerieDays`, url: `https://www.seriedays.com/`, desc: `` },
                 { name: `OnHockey.TV`, url: `https://onhockey.tv/`, desc: `` },
-                { name: `Plex`, url: `https://watch.plex.tv/movies-and-shows/list/trending`, desc: `` },
                 { name: `CrackStreams`, url: `https://crackstreams.mx/`, desc: `` },
                 { name: `StreamsEast`, url: `https://streamseast.mx/`, desc: `` },
-                { name: `GoMovies123`, url: `https://player.yachts/gomovies123/`, desc: `` }, /* 11.10 新增 player 入口 */
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Pluto TV`, url: `https://pluto.tv/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `GoMovies123`, url: `https://player.yachts/gomovies123/`, desc: `` },
+                { name: `Movy`, url: `https://movy.sx/`, desc: `` }, /* 11/23 新增 74u */
+                { name: `7Reels`, url: `https://7reels.cc/`, desc: `` }, /* 11/23 新增 65u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 64,998u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 1,989u */
             ],
             "Spanish-Español": [
-                { name: `Fútbol Libre Full HD`, url: `https://futbollibrefullhd.org/`, desc: `` }, /* 12,760v/3,050u */
                 { name: `Fútbol Libre TV HD`, url: `https://futbollibretvhd.org/`, desc: `` },
-                { name: `Pelota Libre TV`, url: `https://pelotaalibre.la/`, desc: `` }, /* 4,304 visits */
-                { name: `Cuevana3`, url: `https://cuevana3.sc/`, desc: `` }, /* 20v/7u 10.7 */
-                { name: `Fútbol Libre HD`, url: `https://futbollibrehd.lol/`, desc: `` }, /* 3,088 visits */
+                { name: `Cuevana3`, url: `https://cuevana3.sc/`, desc: `` },
+                { name: `Fútbol Libre HD`, url: `https://futbollibrehd.lol/`, desc: `` },
                 { name: `cinecalidad`, url: `https://cinecalidad.am/`, desc: `` },
-                { name: `Fútbol para Todos`, url: `https://futbolparatodos.sx/`, desc: `` },
-                { name: `TV Libre Online`, url: `https://tvlibre.st/`, desc: `` }, /* 1,485v/223u AR 证书修复换域 */
+                { name: `TV Libre Online`, url: `https://tvlibre.st/`, desc: `` },
                 { name: `Sporticos`, url: `https://sporticos.com/es/futbol-libre-tv`, desc: `` },
                 { name: `Ver Películas Ultra`, url: `https://verpeliculasultra.com/`, desc: `` },
-                { name: `Pelotalibre MX`, url: `https://pelotalibre.mx/`, desc: `` }, /* 496v/108u */
-                { name: `RusticoTV`, url: `https://rusticotv.la/`, desc: `` }, /* 124v/24u AR */
+                { name: `Pelotalibre MX`, url: `https://pelotalibre.mx/`, desc: `` },
+                { name: `RusticoTV`, url: `https://rusticotv.la/`, desc: `` },
                 { name: `REPELISPLUS`, url: `https://repelisplus.lat/`, desc: `` },
                 { name: `cinehd`, url: `https://cinehd.app/`, desc: `` },
                 { name: `StreamsEast MX`, url: `https://streamseast.mx/`, desc: `` },
                 { name: `Peelink2`, url: `https://www.peelink2.com/`, desc: `` },
-                { name: `AlanguloTV`, url: `https://alangulotv.cx/`, desc: `` }, /* 134v/36u AR */
+                { name: `AlanguloTV`, url: `https://alangulotv.cx/`, desc: `` },
                 { name: `LaMovie`, url: `https://lamovie.org/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` },
-                { name: `Max.com`, url: `https://www.max.com/ar/es`, desc: `` }
+                { name: `Fútbol Libre`, url: `https://futbol-libre.app/`, desc: `` }, /* 11/23 新增 1,858u */
+                { name: `Fútbol Libre Gol`, url: `https://futbollibretvgol.org/`, desc: `` }, /* 11/23 新增 1,746u */
+                { name: `Pelota Libre SX`, url: `https://pelotalibre.sx/`, desc: `` }, /* 11/23 新增 1,421u */
+                { name: `Fútbol En Vivo`, url: `https://futbolenvivo.top/`, desc: `` }, /* 11/23 新增 851u */
+                { name: `Magis TV APK`, url: `https://magstvhd.com/`, desc: `` }, /* 11/23 新增 841u */
+                { name: `Roja Directa TV Mas`, url: `https://rojadirectatvmas.net/`, desc: `` }, /* 11/23 新增 640u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 18,766u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 91u */
             ],
             "India": [
-                { name: `5movierulz`, url: `https://www.5movierulz.supplies/`, desc: `` }, /* 20,958v/6,295u IN 主域名 */
-                { name: `TamilGun`, url: `https://tamilgun.now/`, desc: `` }, /* 2,148 visits */
+                { name: `5movierulz`, url: `https://www.5movierulz.supplies/`, desc: `` },
+                { name: `TamilGun`, url: `https://tamilgun.now/`, desc: `` },
                 { name: `TamilDhool`, url: `https://tamildhool.tech/`, desc: `` },
-                { name: `Netmirror Co`, url: `https://netmirror.co.in/`, desc: `` }, /* 805 visits, 330 users */
-                { name: `AnimeSalt`, url: `https://animesalt.cx/`, desc: `` }, /* 586v/202u */
-                { name: `EpicSports IN`, url: `https://live.epicsports.in/`, desc: `` }, /* 457v/178u */
-                { name: `Moviesda`, url: `https://moviessda.com/`, desc: `` }, /* 373v/124u */
-                { name: `Hdhub4u`, url: `https://hdhub4u.bi/`, desc: `` }, /* 784 visits, 197 users */
-                { name: `Watchanimeworld`, url: `https://watchanimeworld.one/`, desc: `` }, /* 926 visits, 202 users */
-                { name: `Kisskh`, url: `https://kisskh.is/`, desc: `` }, /* 971 visits, 134 users */
-                { name: `Tamilgun`, url: `https://tamilgun.so/`, desc: `` }, /* 435 visits, 120 users */
-                { name: `Kisskh`, url: `https://kisskh.co/`, desc: `` }, /* 140 visits, 11 users */
-                { name: `New5 Hdhub4u`, url: `https://new5.hdhub4u.cl/?utm=mn1`, desc: `` }, /* 853 visits, 166 users */
-                { name: `Prmovies`, url: `https://prmovies.energy/`, desc: `` }, /* 1211 visits, 140 users */
+                { name: `Netmirror Co`, url: `https://netmirror.co.in/`, desc: `` },
+                { name: `AnimeSalt`, url: `https://animesalt.cx/`, desc: `` },
+                { name: `EpicSports IN`, url: `https://live.epicsports.in/`, desc: `` },
+                { name: `Hdhub4u`, url: `https://hdhub4u.bi/`, desc: `` },
+                { name: `Watchanimeworld`, url: `https://watchanimeworld.one/`, desc: `` },
+                { name: `Kisskh`, url: `https://kisskh.is/`, desc: `` },
+                { name: `Tamilgun`, url: `https://tamilgun.so/`, desc: `` },
+                { name: `New5 Hdhub4u`, url: `https://new16.hdhub4u.cl/`, desc: `` }, /* 11/23 换域 0u */
+                { name: `Prmovies`, url: `https://prmovies.energy/`, desc: `` },
                 { name: `Tooniboy`, url: `https://tooniboy.co/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Hotstar`, url: `https://www.hotstar.com`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` },
-                { name: `YuppTV`, url: `https://www.yupptv.com/fast-tv?genreCode=all`, desc: `` }
-],
+                { name: `Moviesda 新站`, url: `https://gotopage.top/`, desc: `` }, /* 11/23 新增 426u */
+                { name: `EpicSports`, url: `https://epic-sports.blog/`, desc: `` }, /* 11/23 新增 388u */
+                { name: `DesiCinema`, url: `https://desicinema.org/`, desc: `` }, /* 11/23 新增 9u */
+                { name: `YoNo TV`, url: `https://yonotv.net/`, desc: `` }, /* 11/23 新增 6u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 4,183u */
+                { name: `Hotstar`, url: `https://www.hotstar.com`, desc: `` }, /* 正版保留 1,529u */
+            ],
             "Arabic-اَلْعَرَبِيَّةُ": [
-                { name: `Shabakaty Cinemana`, url: `https://cinemana.shabakaty.com/`, desc: `` }, /* 28,113v 10.7 */
-                { name: `KurdCinema`, url: `https://kurdcinama.com/`, desc: `` }, /* 1,304 visits Iraq */
-                { name: `3iskk`, url: `https://3iskk.xyz/`, desc: `` }, /* 402 visits */
+                { name: `Cinemana Live`, url: `https://cinemana.live/`, desc: `` }, /* 11/23 换域 · 原站 25,592u（Iraq 主入口）HTTP 无响应，改用同品牌在营站 */
+                { name: `KurdCinema`, url: `https://kurdcinama.com/`, desc: `` },
+                { name: `3iskk`, url: `https://3iskk.xyz/`, desc: `` },
                 { name: `Koora Live`, url: `https://kooratv.club/`, desc: `` },
-                { name: `KurdSubtitle`, url: `https://kurdsubtitle.net/`, desc: `` }, /* 446 visits Iraq */
-                { name: `Genral-TV`, url: `https://genral-tv.to/`, desc: `` }, /* 867 visits Algeria */
-                { name: `FaselPlus`, url: `https://www.faselplus.cx/`, desc: `` }, /* 2,796v 10.7 */
-                { name: `Sir TV`, url: `https://tvsiir.co/`, desc: `` }, /* 263v/86u 9/9 新增 现役主域名 */
-                { name: `Shabakaty Cinemana CC`, url: `https://cinemana.shabakaty.cc/`, desc: `` }, /* 4,321v 10.7 */
-                { name: `ايجي ديد`, url: `https://tv10.egydead.live/`, desc: `` },
-                { name: `365 Akhbar`, url: `https://365akhbar.com/`, desc: `` }, /* 154v/102u 9/9 新增 */
+                { name: `KurdSubtitle`, url: `https://kurdsubtitle.net/`, desc: `` },
+                { name: `Genral-TV`, url: `https://genral-tv.to/`, desc: `` },
+                { name: `FaselPlus`, url: `https://www.faselplus.cx/`, desc: `` },
+                { name: `Sir TV`, url: `https://tvsiir.co/`, desc: `` },
+                { name: `365 Akhbar`, url: `https://365akhbar.com/`, desc: `` },
                 { name: `EgyBest`, url: `https://www.egybest.co.in/`, desc: `` },
-                { name: `Qrmzi TV`, url: `https://qrmzi.tv/`, desc: `` }, /* 149v/39u DZ */
+                { name: `Qrmzi TV`, url: `https://qrmzi.tv/`, desc: `` },
                 { name: `TV Siir`, url: `https://tv-siir.co/`, desc: `` },
-                { name: `Yallah Shooot`, url: `https://yallah-shooot.com/`, desc: `` }, /* 158v/48u */
+                { name: `Yallah Shooot`, url: `https://yallah-shooot.com/`, desc: `` },
                 { name: `Yalla Shoot`, url: `https://yalla-shoot-lives.com/`, desc: `` },
-                { name: `WitAnime`, url: `https://witanime.site/`, desc: `` }, /* 56v/13u */
+                { name: `WitAnime`, url: `https://witanime.site/`, desc: `` },
                 { name: `Yassir TV`, url: `https://yassirtv.com/`, desc: `` },
-                { name: `Yalln Live`, url: `https://w1.yalln.online/`, desc: `` }, /* 150v/70u 9/9 新增 */
-                { name: `MobiKora`, url: `https://mobikora.live/`, desc: `` }, /* 167v/63u 9/9 新增 */
-                { name: `Fabor TV`, url: `https://fabor-tv.to/`, desc: `` }, /* 59v/8u */
+                { name: `MobiKora`, url: `https://mobikora.live/`, desc: `` },
+                { name: `Fabor TV`, url: `https://fabor-tv.to/`, desc: `` },
                 { name: `WeCima`, url: `https://wecima.gripe/`, desc: `` },
                 { name: `Akwams`, url: `https://akwams.org/`, desc: `` },
                 { name: `Akwam`, url: `https://akwam.ss/`, desc: `` },
@@ -324,103 +308,94 @@
                 { name: `قصة عشق`, url: `https://eshaeq.com/`, desc: `` },
                 { name: `الاسطورة`, url: `https://www.hd7.live/`, desc: `` },
                 { name: `موقع برستيج`, url: `https://bos.brstej.com/index27`, desc: `` },
-                { name: `KooraLive.icu`, url: `https://kooralive.icu/`, desc: `` }, /* 1,162v/193u DZ/TN 11.9 换域 */
+                { name: `KooraLive.icu`, url: `https://kooralive.icu/`, desc: `` },
                 { name: `Yalla Tree`, url: `https://yallatree.online/`, desc: `` },
-                { name: `Lyallpur TV`, url: `https://lyallpur.online/`, desc: `` }, /* 105v/65u 9/9 新增 */
+                { name: `Lyallpur TV`, url: `https://lyallpur.online/`, desc: `` },
                 { name: `Kora-Sia`, url: `https://b.kora-sia.com/`, desc: `` },
                 { name: `TV-Siir`, url: `https://tv-siir.net/`, desc: `` },
                 { name: `Paanda-HD`, url: `https://p1.paanda-hd.com/`, desc: `` },
-                { name: `Yalla1Shot`, url: `https://yalla1shot.com/`, desc: `` }, /* 86v/25u */
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Shahid MBC`, url: `https://shahid.mbc.net/ar`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `Yalla1Shot`, url: `https://yalla1shot.com/`, desc: `` },
+                { name: `بینەر Beenar`, url: `https://beenar.net/`, desc: `` }, /* 11/23 新增 509u */
+                { name: `Koora Live LA`, url: `https://kooralive.la/`, desc: `` }, /* 11/23 新增 434u */
+                { name: `قصة عشق Qeseh`, url: `https://qeseh.net/`, desc: `` }, /* 11/23 新增 371u */
+                { name: `3shq`, url: `https://3shq.net/`, desc: `` }, /* 11/23 新增 275u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 11,718u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 965u */
             ],
             "Bahasa Indonesia": [
-                { name: `LK21 (tv12)`, url: `https://tv12.lk21official.cc/`, desc: `` }, /* 5,597 visits */
+                { name: `LK21 (tv12)`, url: `https://tv12.lk21official.cc/`, desc: `` },
                 { name: `IDLIX`, url: `https://z2.idlixku.com/`, desc: `` },
                 { name: `LK21 (tv1)`, url: `https://tv1.lk21official.dev/`, desc: `` },
-                { name: `LK21 TV`, url: `https://tv1.lk21film.xyz/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Vidio`, url: `https://www.vidio.com/`, desc: `` },
-                { name: `RCTI+`, url: `https://www.rctiplus.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` },
-                { name: `WeTV`, url: `https://wetv.vip/`, desc: `` }
+                { name: `Anichin`, url: `https://anichin.moe/`, desc: `` }, /* 11/23 新增 132u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 1,569u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Thailand-ภาษาไทย": [
-                { name: `GoSeries4K`, url: `https://goseries4k.com/`, desc: `` }, /* 345v/118u */
+                { name: `GoSeries4K`, url: `https://goseries4k.com/`, desc: `` },
                 { name: `Dooball66`, url: `https://www3.xn--72czaud0ezbn4b8de.com/live`, desc: `` },
-                { name: `24HD`, url: `https://www.24-hdc.com/`, desc: `` }, /* 3,474v/668u TH 别名统一 */
-                { name: `037HDD`, url: `https://www.037-hdd.com/`, desc: `` }, /* 1,332v/420u TH */
-                { name: `24HD Media`, url: `https://24hd.media/`, desc: `` }, /* 320v/144u */
-                { name: `25 HD`, url: `https://25-hd.com/`, desc: `` }, /* 155v/61u */
-                { name: `123HD`, url: `https://www.123-hdc.com/`, desc: `` }, /* 3,201v/543u TH 别名统一 */
+                { name: `24HD`, url: `https://www.24-hdc.com/`, desc: `` },
+                { name: `037HDD`, url: `https://www.037-hdd.com/`, desc: `` },
+                { name: `24HD Media`, url: `https://24hd.media/`, desc: `` },
+                { name: `25 HD`, url: `https://25-hd.com/`, desc: `` },
+                { name: `123HD`, url: `https://www.123-hdc.com/`, desc: `` },
                 { name: `GDD Live Now`, url: `https://m.gddlivenow.com/`, desc: `` },
                 { name: `PVL Live`, url: `https://pvl.ph/live`, desc: `` },
                 { name: `Ball67`, url: `https://ball67.com/`, desc: `` },
-                { name: `AdInTrend TV`, url: `https://adintrend.tv/`, desc: `` }, /* 245v/58u */
+                { name: `AdInTrend TV`, url: `https://adintrend.tv/`, desc: `` },
                 { name: `Baanball 4K`, url: `https://baanball4k.com/`, desc: `` },
                 { name: `9Nung`, url: `https://9.9nung.com/`, desc: `` },
                 { name: `movie2fin`, url: `https://www.movie2fin.com/`, desc: `` },
-                { name: `2499HD Online`, url: `https://2499hdonline.com/`, desc: `` }, /* 884v/388u TH */
-                { name: `77-HD`, url: `https://77-hd.com/`, desc: `` }, /* 1,039v/298u TH */
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `2499HD Online`, url: `https://2499hdonline.com/`, desc: `` },
+                { name: `77-HD`, url: `https://77-hd.com/`, desc: `` },
+                { name: `24HD Today`, url: `https://24hd.today/`, desc: `` }, /* 11/23 新增 736u */
+                { name: `Wow-Drama`, url: `https://wow-drama.com/`, desc: `` }, /* 11/23 新增 394u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 797u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Russian-Русский": [
                 { name: `Rezka`, url: `https://rezka.ag/`, desc: `` },
                 { name: `UAKino`, url: `https://uakino.best/`, desc: `` },
                 { name: `VIKS TV`, url: `https://live.viks.tv/`, desc: `` },
                 { name: `LordSerials`, url: `https://lordserials.fan/`, desc: `` },
-                { name: `Kinogo`, url: `https://kinogo.online/`, desc: `` }, /* 583v 10.7 */
+                { name: `Kinogo`, url: `https://kinogo.online/`, desc: `` },
                 { name: `SeasonVar`, url: `https://seasonvar.ru/`, desc: `` },
-                { name: `Oxax TV`, url: `https://oxax.tv/`, desc: `` }, /* 440v 10.7 */
-                { name: `Anime-Bit`, url: `https://anime-bit.ru/`, desc: `` }, /* 61v/4u */
+                { name: `Anime-Bit`, url: `https://anime-bit.ru/`, desc: `` },
                 { name: `lordfilm`, url: `https://go.lordfilm5.pro/`, desc: `` },
-                { name: `Gidonline`, url: `https://gidonline.fun/`, desc: `` }, /* 587v 10.7 */
-                { name: `U-TV`, url: `https://u-tv.ru/`, desc: `` }, /* 107v/55u */
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Yandex`, url: `https://yandex.ru/`, desc: `` },
-                { name: `Kinopoisk`, url: `https://kinopoisk.ru/`, desc: `` },
-                { name: `Rutube`, url: `https://rutube.ru/`, desc: `` },
-                { name: `OKKO TV`, url: `https://okko.tv/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `Gidonline`, url: `https://gidonline.fun/`, desc: `` },
+                { name: `U-TV`, url: `https://u-tv.ru/`, desc: `` },
+                { name: `LiveBall`, url: `https://liveball.sx/`, desc: `` }, /* 11/23 新增 142u */
+                { name: `Smotret.TV`, url: `https://smotret.tv/`, desc: `` }, /* 11/23 新增 92u */
+                { name: `Pokaz`, url: `https://pokaz.me/`, desc: `` }, /* 11/23 新增 14u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 1,301u */
+                { name: `Yandex`, url: `https://yandex.ru/`, desc: `` }, /* 正版保留 1,279u */
             ],
             "Portuguese-Português": [
                 { name: `animesdigital`, url: `https://animesdigital.org/`, desc: `` },
                 { name: `MegafilmesHD`, url: `https://megafilmeshd.one/`, desc: `` },
-                { name: `FlashScore`, url: `https://www.flashscore.pt/`, desc: `` },
-                { name: `AnimesOnlineCC`, url: `https://animesonlinecc.to/`, desc: `` }, /* 755v/93u BR 11.9 换站 */
+                { name: `AnimesOnlineCC`, url: `https://animesonlinecc.to/`, desc: `` },
                 { name: `Filmeflix`, url: `https://filmeflix.biz/`, desc: `` },
                 { name: `pobreflix`, url: `https://www.pobreflixtv.casino/`, desc: `` },
-                { name: `pobreflix`, url: `https://www.pobreflixtv.locker/`, desc: `` },
                 { name: `Superflix`, url: `https://superflixapi.cv/inicio`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` },
-                { name: `Max`, url: `https://www.max.com/`, desc: `` }
+                { name: `TugaFlix`, url: `https://tugaflix.site/`, desc: `` }, /* 11/23 新增 42u */
+                { name: `TV A Cabo`, url: `https://tvacabo.top/`, desc: `` }, /* 11/23 新增 18u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 953u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Portuguese Sport-Português esporte": [
                 { name: `FuteMAX No ADS`, url: `https://futemax.eco/`, desc: `` },
-                { name: `JustWatch Sports`, url: `https://www.justwatch.com/br/esporte`, desc: `` },
-                { name: `Prime Video Sports`, url: `https://www.primevideo.com/sports/ref=atv_nb_lcl_pt_BR`, desc: `` }
+                { name: `Prime Video Sports`, url: `https://www.primevideo.com/sports/ref=atv_nb_lcl_pt_BR`, desc: `` }, /* 正版保留 0u */
+                { name: `JustWatch Sports`, url: `https://www.justwatch.com/br/esporte`, desc: `` }, /* 正版保留 0u */
             ],
             "Malay - Melayu": [
                 { name: `TamilGun`, url: `https://tamilgun.now/`, desc: `` },
                 { name: `TamilDhool`, url: `https://tamildhool.tech/`, desc: `` },
-                { name: `Arivumani TV`, url: `https://arivumani.net/`, desc: `` }, /* 4,752v/361u MY */
-                { name: `Kollysub Malay`, url: `https://tamilsubmalay.com/`, desc: `` }, /* 783v/59u MY */
-                { name: `TamilCrow`, url: `https://www.1tamilcrow.net/`, desc: `` }, /* 699v/59u MY/BN */
-                { name: `RTMKlik`, url: `https://rtmklik.rtm.gov.my/live/sukanrtm`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` },
-                { name: `Viu`, url: `https://www.viu.com/ott/my`, desc: `` },
-                { name: `meWATCH`, url: `https://www.mewatch.sg/languages/malay`, desc: `` },
-                { name: `sooka`, url: `https://sooka.my/`, desc: `` }
+                { name: `Arivumani TV`, url: `https://arivumani.net/`, desc: `` },
+                { name: `Kollysub Malay`, url: `https://tamilsubmalay.com/`, desc: `` },
+                { name: `TamilCrow`, url: `https://www.1tamilcrow.net/`, desc: `` },
+                { name: `欧乐影院 Olevod`, url: `https://olevod.com/`, desc: `` }, /* 11/23 新增 252u */
+                { name: `LiveSports088`, url: `https://livesports088.is/`, desc: `` }, /* 11/23 新增 205u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 3,365u */
+                { name: `RTMKlik`, url: `https://rtmklik.rtm.gov.my/live/sukanrtm`, desc: `` }, /* 正版保留 425u */
             ],
             "Bengali-বাংলা": [
                 { name: `MLWBD`, url: `https://mlwbd.is/`, desc: `` },
@@ -428,95 +403,85 @@
                 { name: `Flixmet`, url: `https://flixmet.net/`, desc: `` },
                 { name: `BanglaFlix`, url: `https://banglaflix.com.bd/`, desc: `` },
                 { name: `SportzFys`, url: `https://sportzfys.io/`, desc: `` },
-                { name: `Bongo BD`, url: `https://bongobd.com/`, desc: `` },
-                { name: `Hoichoi`, url: `https://hoichoi.tv/`, desc: `` },
-                { name: `Toffee`, url: `https://toffeelive.com/en`, desc: `` },
-                { name: `Klikk`, url: `https://www.klikk.tv/`, desc: `` },
-                { name: `TheMovieBox`, url: `https://themoviebox.xyz/`, desc: `` }, /* 667 visits */
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
-            ,
-                { name: `MovieLinkBD`, url: `https://movielinkbd.one/`, desc: `` }, /* 83v/25u */
-                { name: `SportzFy APK`, url: `https://sportzfyapk.org/`, desc: `` }, /* 108v/62u */
-                { name: `AnimeSalt`, url: `https://animesalt.cx/`, desc: `` }, /* 108v/26u */
-                { name: `CTG Movies`, url: `https://ctgmovies.com/`, desc: `` }, /* 36v/17u */
-                { name: `CineFreak BD`, url: `https://cinefreak.net/`, desc: `` }, /* 40v/6u */
+                { name: `TheMovieBox`, url: `https://themoviebox.xyz/`, desc: `` },
+                { name: `MovieLinkBD`, url: `https://movielinkbd.one/`, desc: `` },
+                { name: `SportzFy APK`, url: `https://sportzfyapk.org/`, desc: `` },
+                { name: `AnimeSalt`, url: `https://animesalt.cx/`, desc: `` },
+                { name: `CTG Movies`, url: `https://ctgmovies.com/`, desc: `` },
+                { name: `CineFreak BD`, url: `https://cinefreak.net/`, desc: `` },
+                { name: `CricFy TV`, url: `https://cricfytv.net/`, desc: `` }, /* 11/23 新增 74u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 3,106u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Tamil - தமிழ்": [
-                { name: `5movierulz`, url: `https://www.5movierulz.supplies/`, desc: `` }, /* 67,897v/13,336u IN 全别名跳转 */
+                { name: `5movierulz`, url: `https://www.5movierulz.supplies/`, desc: `` },
                 { name: `TamilGun`, url: `https://tamilgun.now/`, desc: `` },
                 { name: `TamilDhool`, url: `https://tamildhool.tech/`, desc: `` },
-                { name: `Moviesda`, url: `https://moviezda.com/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `Moviesda 新站`, url: `https://gotopage.top/`, desc: `` }, /* 11/23 新增 426u */
+                { name: `EpicSports`, url: `https://epic-sports.blog/`, desc: `` }, /* 11/23 新增 388u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 7,577u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Sinhala-සිංහල": [
-                { name: `CineSubz`, url: `https://cinesubz.lk/`, desc: `` }, /* 142v/23u 10.7 */
-                { name: `CeyFLiX`, url: `https://ceyflix.com/`, desc: `` }, /* 353 visits */
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `CineSubz`, url: `https://cinesubz.lk/`, desc: `` },
+                { name: `CeyFLiX`, url: `https://ceyflix.com/`, desc: `` },
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 32u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Pakistan": [
-                { name: `5movierulz`, url: `https://www.5movierulz.supplies/`, desc: `` }, /* 67,897v/13,336u IN 全别名跳转 */
+                { name: `5movierulz`, url: `https://www.5movierulz.supplies/`, desc: `` },
                 { name: `MovieBox Pro`, url: `https://movieboxpro.app/`, desc: `` },
-                { name: `Qayadat Play`, url: `https://play.qayadat.org/`, desc: `` },
-                { name: `Netmirror GG`, url: `https://netmirror.gg/`, desc: `` }, /* 356v 10.7 */
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `FanCode`, url: `https://www.fancode.com/`, desc: `` },
-                { name: `Tapmad`, url: `https://www.tapmad.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `Netmirror GG`, url: `https://netmirror.gg/`, desc: `` },
+                { name: `Tamashaweb`, url: `https://tamashaweb.com/`, desc: `` }, /* 11/23 新增 177u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 1,460u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 119u */
             ],
             "Chinese-中文": [
-                { name: `GimyTV 劇迷`, url: `https://gimytv.biz/`, desc: `` }, /* 736 visits */
-                { name: `90zhibo`, url: `https://www.90zhibo.com/`, desc: `` }, /* 114 visits */
-                { name: `gimytw`, url: `https://gimytw.cc/`, desc: `` }, /* 89 visits */
-                { name: `777TV`, url: `https://777tv.ai/`, desc: `` }, /* 6,073v 10.7 */
-                { name: `GimyAI`, url: `https://gimyai.tw/`, desc: `` }, /* 3,864v 10.7 */
+                { name: `GimyTV 劇迷`, url: `https://gimytv.biz/`, desc: `` },
+                { name: `90zhibo`, url: `https://www.90zhibo.com/`, desc: `` },
+                { name: `gimytw`, url: `https://gimytw.cc/`, desc: `` },
+                { name: `777TV`, url: `https://777tv.ai/`, desc: `` },
+                { name: `GimyAI`, url: `https://gimyai.tw/`, desc: `` },
                 { name: `JRKAN直播`, url: `https://www.jrs21.com/`, desc: `` },
                 { name: `857ZB2`, url: `https://857zb2.com/`, desc: `` },
                 { name: `4K电影网`, url: `https://www.4kcz.com/`, desc: `` },
-                { name: `LIBVIO`, url: `https://www.libvio.fun/`, desc: `` },
                 { name: `努努影院`, url: `https://nnyy.in/`, desc: `` },
                 { name: `anime1`, url: `https://anime1.me/`, desc: `` },
-                { name: `99i影城`, url: `https://99itv.net/`, desc: `` },
-                { name: `YSFP TV`, url: `http://www.yfsptv.com/`, desc: `` }, /* 1,265v/219u HK/SG 11.9 换域 */
-                { name: `Movieffm`, url: `https://www.mvffm.net/home/`, desc: `` }, /* 3,137v/673u HK/TW */
-                { name: `楓林網`, url: `https://8maple.st/`, desc: `` }, /* 1,446v/176u TW/HK */
-                { name: `独播库`, url: `https://www.dbku.tv/`, desc: `` }, /* 1,245v/169u HK/SG */
-                { name: `Yes Live TV`, url: `https://yeslivetv.com/`, desc: `` }, /* 1,739v/118u TW/HK */
-                { name: `viu.tv`, url: `https://viu.tv/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `bilibili`, url: `https://www.bilibili.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `99i影城`, url: `https://99itv.tv/`, desc: `` }, /* 11/23 换域 111u */
+                { name: `YSFP TV`, url: `http://www.yfsptv.com/`, desc: `` },
+                { name: `Movieffm`, url: `https://www.mvffm.net/home/`, desc: `` },
+                { name: `楓林網`, url: `https://8maple.st/`, desc: `` },
+                { name: `独播库`, url: `https://www.dbku.tv/`, desc: `` },
+                { name: `Yes Live TV`, url: `https://yeslivetv.com/`, desc: `` },
+                { name: `欧乐影院`, url: `https://olevod.com/`, desc: `` }, /* 11/23 新增 252u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 5,849u */
+                { name: `viu.tv`, url: `https://viu.tv/`, desc: `` }, /* 正版保留 81u */
             ],
             "Ukraine-Україна": [
-                { name: `VIKS TV`, url: `https://live.viks.tv/`, desc: `` }, /* 625 visits */
-                { name: `Televizo Live`, url: `https://televizo.live/`, desc: `` }, /* 356 visits */
-                { name: `UAKino`, url: `https://uakino.best/`, desc: `` }, /* 211 visits */
-                { name: `Rezka UA`, url: `https://rezka-ua.tv/`, desc: `` }, /* 449v 10.7 */
-                { name: `UAKinogo`, url: `https://uakinogo.is/`, desc: `` }, /* 429v 10.7 */
-                { name: `UAFLIX`, url: `https://uafix.net/`, desc: `` }, /* 1,746v/389u UA */
-                { name: `UASerials`, url: `https://uaserials.com/`, desc: `` }, /* 1,171v/193u UA */
-                { name: `Kinobase`, url: `https://kinobase.org/`, desc: `` }, /* 3,043v/213u BY/UA/KZ */
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `VIKS TV`, url: `https://live.viks.tv/`, desc: `` },
+                { name: `Televizo Live`, url: `https://televizo.live/`, desc: `` },
+                { name: `UAKino`, url: `https://uakino.best/`, desc: `` },
+                { name: `Rezka UA`, url: `https://rezka-ua.tv/`, desc: `` },
+                { name: `UAKinogo`, url: `https://uakinogo.io/`, desc: `` }, /* 11/23 换域 79u */
+                { name: `UAFLIX`, url: `https://uafix.net/`, desc: `` },
+                { name: `UASerials`, url: `https://uaserials.my/`, desc: `` }, /* 11/23 换域 125u */
+                { name: `Kinobase`, url: `https://kinobase.org/`, desc: `` },
+                { name: `LiveBall`, url: `https://liveball.sx/`, desc: `` }, /* 11/23 新增 142u */
+                { name: `Kinokrad`, url: `https://kinokrad.im/`, desc: `` }, /* 11/23 新增 62u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 584u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Philippines": [
-                { name: `TheMovieBox`, url: `https://themoviebox.xyz/`, desc: `` }, /* 667 visits */
-                { name: `MovieBox PH`, url: `https://movieboxhd.net/`, desc: `` }, /* 471 visits */
-                { name: `KissKH`, url: `https://kisskh.do/`, desc: `` }, /* 414 visits */
-                { name: `Movie-Box`, url: `https://movie-box.co/`, desc: `` }, /* 286 visits */
-                { name: `AnimeHeaven`, url: `https://animeheaven.me/`, desc: `` }, /* 2,517v/67u 10.7 */
-                { name: `Vidbox`, url: `https://vidbox.vc/`, desc: `` }, /* 1,591v/132u 10.7 */
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `TheMovieBox`, url: `https://themoviebox.xyz/`, desc: `` },
+                { name: `MovieBox PH`, url: `https://movieboxhd.net/`, desc: `` },
+                { name: `KissKH`, url: `https://kisskh.do/`, desc: `` },
+                { name: `Movie-Box`, url: `https://movie-box.co/`, desc: `` },
+                { name: `AnimeHeaven`, url: `https://animeheaven.me/`, desc: `` },
+                { name: `Vidbox`, url: `https://vidbox.vc/`, desc: `` },
+                { name: `Movy`, url: `https://movy.sx/`, desc: `` }, /* 11/23 新增 74u */
+                { name: `7Reels`, url: `https://7reels.cc/`, desc: `` }, /* 11/23 新增 65u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 358u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Turkish-Türkçe": [
                 { name: `Ecanli TV Izle`, url: `https://www.ecanlitvizle.live/`, desc: `` },
@@ -527,290 +492,263 @@
                 { name: `jetfilmizle`, url: `https://jetfilmizle.io/`, desc: `` },
                 { name: `hdfilmcehennemi`, url: `https://hdfilmcehennemi.gen.tr/`, desc: `` },
                 { name: `kinoger`, url: `https://kinoger.to/`, desc: `` },
-                { name: `kinox`, url: `https://kinox.to/`, desc: `` },
-                { name: `Dizibox`, url: `https://www.dizibox.com/`, desc: `` }, /* 353 visits */
+                { name: `Dizibox`, url: `https://www.dizibox.com/`, desc: `` },
                 { name: `fullhdfilmizlesene`, url: `https://www.fullhdfilmizlesene.now/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `Ddizi`, url: `https://ddizi.tel/`, desc: `` }, /* 11/23 新增 141u */
+                { name: `Dizipal`, url: `https://dizipal2149.com/`, desc: `` }, /* 11/23 新增 57u */
+                { name: `WebDramaTurkey`, url: `https://webdramaturkey2.com/`, desc: `` }, /* 11/23 新增 54u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 720u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 186u */
             ],
             "Vietnamese-Tiếng Việt": [
-                { name: `Xoilac TV`, url: `https://xoilacxbg.tv/`, desc: `` },
+                { name: `Xoilac TV`, url: `https://xoilacxbs.tv/`, desc: `` }, /* 11/23 换域 71u */
                 { name: `TVHay`, url: `https://tvhay.org/`, desc: `` },
                 { name: `PhimHD`, url: `https://phimhdcss.com/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `HHKungfu`, url: `https://hhkungfu.ee/`, desc: `` }, /* 11/23 新增 16u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 479u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Korean-한국어": [
-                { name: `TVMon`, url: `https://tvmon1.com/`, desc: `` }, /* 1,932v/479u 10.7 */
-                { name: `TVWiki`, url: `https://tvwikilnk.org/`, desc: `` }, /* 556v/226u 10.7 */
-                { name: `AsianCrush`, url: `https://asianc.sh/`, desc: `` },
+                { name: `TVMon`, url: `https://tvmon1.com/`, desc: `` },
+                { name: `TVWiki`, url: `https://tvwikilnk1.org/`, desc: `` }, /* 11/23 换域 141u */
                 { name: `MyAsianTV`, url: `https://myasiantv.ac/`, desc: `` },
                 { name: `hhp`, url: `https://hhp.kr/`, desc: `` },
                 { name: `KissKH`, url: `https://kisskh.org/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 194u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Japanese-日本語": [
-                { name: `animepahe`, url: `https://animepahe.su/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `animepahe`, url: `https://animepahe.ch/`, desc: `` }, /* 11/23 换域 0u */
+                { name: `SoloTeVe`, url: `https://soloteve.tv/`, desc: `` }, /* 11/23 新增 8u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 60u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "French-Français": [
                 { name: `Stream-Complet`, url: `https://stream-complet.fr/`, desc: `` },
                 { name: `french-stream (new)`, url: `https://french-stream.one/`, desc: `` },
                 { name: `XalaFlix`, url: `https://xalaflix.fr/`, desc: `` },
-                { name: `French Stream .NET`, url: `https://french-stream.net/`, desc: `` }, /* 1,083v 10.7 */
+                { name: `French Stream .NET`, url: `https://french-stream.net/`, desc: `` },
                 { name: `CineHD`, url: `https://cinehd.vc/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `Anime-Sama`, url: `https://anime-sama.to/`, desc: `` }, /* 11/23 新增 197u */
+                { name: `NHL24ALL`, url: `https://nhl24all.ir/`, desc: `` }, /* 11/23 新增 153u */
+                { name: `SlapStreams`, url: `https://slapstreams.com/`, desc: `` }, /* 11/23 新增 127u */
+                { name: `StreamEast Cool`, url: `https://streameast.cool/`, desc: `` }, /* 11/23 新增 87u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 1,908u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 131u */
             ],
             "German-Deutsch": [
                 { name: `HUHU`, url: `https://huhu.to/`, desc: `` },
                 { name: `Moflix Stream`, url: `https://moflix-stream.xyz/`, desc: `` },
-                { name: `StreamCloud`, url: `https://streamcloud.date/`, desc: `` }, /* 11.9 换域 */
-                { name: `kinox`, url: `https://kinox.to/`, desc: `` },
+                { name: `StreamCloud`, url: `https://streamcloud.date/`, desc: `` },
                 { name: `FilmPalast`, url: `https://filmpalast.to/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 360u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 8u */
             ],
             "Italian-Italiano": [
                 { name: `CB01`, url: `https://cb01.download/`, desc: `` },
-                { name: `AnimeUnity`, url: `https://www.animeunity.co/`, desc: `` }, /* 123v/31u IT 11.9 换域 */
-                { name: `Streaming Community`, url: `https://www.streaming-community.day/`, desc: `` }, /* 380v/89u IT */
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `AnimeUnity`, url: `https://www.animeunity.co/`, desc: `` },
+                { name: `Streaming Community`, url: `https://www.streaming-community.day/`, desc: `` },
+                { name: `Streaming Community 备线`, url: `https://streamingcommunityz.shiksha/`, desc: `` }, /* 11/23 新增 122u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 113u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Polish-Polski": [
                 { name: `ekino-tv`, url: `https://ekino.ws/`, desc: `` },
-                { name: `Zaluknij`, url: `https://zaluknij.cc/`, desc: `` }, /* 578v/27u 10.7 */
+                { name: `Zaluknij`, url: `https://zaluknij.cc/`, desc: `` },
                 { name: `KinoGo`, url: `https://kinogo.media/`, desc: `` },
-                { name: `Filmweb`, url: `https://www.filmweb.pl/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 303u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Hindī - हिन्दी": [
                 { name: `Vegamovies`, url: `https://1vegamovies.beer/`, desc: `` },
                 { name: `Filmyzilla`, url: `https://filmyzilla.com.vc/`, desc: `` },
                 { name: `MultiMovies`, url: `https://multimovies.motorcycles/`, desc: `` },
                 { name: `Tooniboy`, url: `https://tooniboy.co/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
-            ,
-                { name: `CineJoy`, url: `https://cinejoy.pk/`, desc: `` }, /* 282v/75u */
+                { name: `CineJoy`, url: `https://cinejoy.pk/`, desc: `` },
+                { name: `Moviesda 新站`, url: `https://gotopage.top/`, desc: `` }, /* 11/23 新增 426u */
+                { name: `EpicSports`, url: `https://epic-sports.blog/`, desc: `` }, /* 11/23 新增 388u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 4,183u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Hungarian-magyar": [
-                { name: `FilmInVazio`, url: `https://filminvazio.pro/`, desc: `` }, /* 493v/57u 10.7 */
+                { name: `FilmInVazio`, url: `https://filminvazio.pro/`, desc: `` },
                 { name: `JobbMintATv`, url: `https://jobbmintatv.pro/`, desc: `` },
-                { name: `M4 Sport`, url: `https://m4sport.hu/`, desc: `` },
-                { name: `Videa`, url: `https://videa.hu/`, desc: `` },
-                { name: `Indavideo`, url: `https://indavideo.hu/`, desc: `` }, /* 359v 10.7 */
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 142u */
+                { name: `M4 Sport`, url: `https://m4sport.hu/`, desc: `` }, /* 正版保留 41u */
             ],
             "Bulgarian-български": [
-                { name: `Filmizip`, url: `https://filmizip.com/`, desc: `` }, /* 1,810v/194u 10.7 */
-                { name: `GledaiTV`, url: `https://gledaitv.fan/`, desc: `` }, /* 223v/40u 10.7 */
+                { name: `Filmizip`, url: `https://filmizip.com/`, desc: `` },
+                { name: `GledaiTV`, url: `https://gledaitv.fan/`, desc: `` },
                 { name: `Playtube`, url: `https://playtube.tv/`, desc: `` },
                 { name: `VsichkiFilmi`, url: `https://vsichkifilmi.net/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 76u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 28u */
             ],
             "Dutch - Nederlands": [
-                { name: `Videoland`, url: `https://www.videoland.com/nl/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `BingeBang`, url: `https://bingebang.st/`, desc: `` }, /* 11/23 新增 5u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 138u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Romanian - Română": [
-                { name: `TV Online 24`, url: `https://tvonline24.net/`, desc: `` }, /* 303v/10u 10.7 */
-                { name: `TvOnline123`, url: `https://tvonline123.eu/`, desc: `` }, /* 185v/15u 10.7 */
-                { name: `VeziAici`, url: `https://veziaici.net/`, desc: `` }, /* 116v/17u 10.7 */
+                { name: `TV Online 24`, url: `https://tvonline24.net/`, desc: `` },
+                { name: `TvOnline123`, url: `https://tvonline123.eu/`, desc: `` },
+                { name: `VeziAici`, url: `https://veziaici.net/`, desc: `` },
                 { name: `TopFilmeOnline`, url: `https://topfilmeonline.ro/`, desc: `` },
                 { name: `FilmeHD`, url: `https://filmehd.to/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 135u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Croatian - Hrvatski": [
-                { name: `JaGledam`, url: `https://jagledam.com/`, desc: `` }, /* 686v/48u 10.7 */
-                { name: `TurskeSerije`, url: `https://turskeserije.tv/`, desc: `` }, /* 635v/70u 10.7 */
+                { name: `JaGledam`, url: `https://jagledam.com/`, desc: `` },
+                { name: `TurskeSerije`, url: `https://turskeserije.tv/`, desc: `` },
                 { name: `Filmovizija`, url: `https://www.filmovi.me/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 109u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 3u */
             ],
             "Swedish-Svenska": [
-                { name: `DreamFilm`, url: `https://dreamfilm.se/`, desc: `` }, /* 11.9 换域 */
-                { name: `Viaplay`, url: `https://viaplay.se/se-sv/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `DreamFilm`, url: `https://dreamfilm.se/`, desc: `` },
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 30u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Slovak-slovenský": [
                 { name: `Bombuj`, url: `https://bombuj.si/`, desc: `` },
-                { name: `Popcornuj TV`, url: `https://tv.popcornuj.eu/`, desc: `` }, /* 324v/4u 10.7 */
-                { name: `TV Markíza`, url: `https://www.markiza.sk/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `Popcornuj TV`, url: `https://tv.popcornuj.eu/`, desc: `` },
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 50u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Danish - dansk": [
-                { name: `DreamFilm`, url: `https://dreamfilm.se/`, desc: `` }, /* 11.9 换域 */
-                { name: `Filmcentralen`, url: `https://filmcentralen.dk/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `DreamFilm`, url: `https://dreamfilm.se/`, desc: `` },
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 21u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Afrikaans-Afrikaans": [
-                { name: `AfriForumTV`, url: `https://afriforumtv.co.za/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `StreameX`, url: `https://streamex.hn/`, desc: `` }, /* 11/23 新增 57u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 241u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Uzbek-o'zbek": [
-                { name: `AsilMedia`, url: `https://asilmedia.org/`, desc: `` }, /* 886v/88u 10.7 */
+                { name: `AsilMedia`, url: `https://asilmedia.org/`, desc: `` },
                 { name: `Freekino`, url: `https://freekino.net/uz`, desc: `` },
                 { name: `Mover.uz`, url: `https://tv.mover.uz/#/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 86u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Persian-فارسی": [
-                { name: `PersianMovieBox`, url: `https://iranmoviesbox.com/`, desc: `` }, /* 353 visits */
-                { name: `فیلیمو`, url: `https://www.filimo.com/`, desc: `` }, /* 2,159v/326u IR */
-                { name: `فیلم‌نت`, url: `https://tv.filmnet.ir/`, desc: `` }, /* 1,132v/235u IR */
-                { name: `تلوبیون`, url: `https://telewebion.ir/`, desc: `` }, /* 1,312v/263u IR */
-                { name: `نماوا`, url: `https://tv.namava.ir/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `PersianMovieBox`, url: `https://iranmoviesbox.com/`, desc: `` },
+                { name: `Anten Sports`, url: `https://anten.ir/`, desc: `` }, /* 11/23 新增 23u */
+                { name: `DigiMoviez`, url: `https://digimoviez53.top/`, desc: `` }, /* 11/23 新增 14u */
+                { name: `UpTV`, url: `https://uptvs.com/`, desc: `` }, /* 11/23 新增 10u */
+                { name: `فیلم‌نت`, url: `https://tv.filmnet.ir/`, desc: `` }, /* 正版保留 271u */
+                { name: `فیلیمو`, url: `https://www.filimo.com/`, desc: `` }, /* 正版保留 223u */
             ],
             "Galician-galego": [
                 { name: `Cinemania`, url: `https://cinemania.cc/`, desc: `` },
                 { name: `Gnula`, url: `https://gnula.se/`, desc: `` },
-                { name: `AGalega`, url: `https://www.agalega.gal/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 137u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 58u */
             ],
             "Hebrew-עִברִית": [
                 { name: `Screen iL`, url: `https://screenil.com/`, desc: `` },
-                { name: `כאן 11`, url: `https://www.kan.org.il/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 103u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Czech-Čeština": [
                 { name: `Bombuj`, url: `https://bombuj.si/`, desc: `` },
                 { name: `Serialy.sx`, url: `https://serialy.sx/`, desc: `` },
                 { name: `SledujFilmy`, url: `https://ww.sledujfilmy.io/`, desc: `` },
-                { name: `Stream.cz`, url: `https://www.stream.cz/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `Přehraj.to`, url: `https://prehrajto.cz/`, desc: `` }, /* 11/23 新增 42u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 85u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Greek-ελληνικά": [
                 { name: `greek-movies`, url: `https://greek-movies.com/`, desc: `` },
-                { name: `Sport FM TV`, url: `https://www.sportfmtv.gr/`, desc: `` }, /* 676v/251u GR */
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `Sport FM TV`, url: `https://www.sportfmtv.gr/`, desc: `` },
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 129u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 27u */
             ],
             "Norwegian-norsk": [
-                { name: `DreamFilm`, url: `https://dreamfilm.se/`, desc: `` }, /* 11.9 换域 */
-                { name: `NRK TV`, url: `https://tv.nrk.no/`, desc: `` },
-                { name: `TV 2 Play`, url: `https://play.tv2.no/direkte-tv/tv-2-sportskanalen/tv-2-sport-1-733180.html`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `DreamFilm`, url: `https://dreamfilm.se/`, desc: `` },
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 21u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
+            ],
+            "Lithuania-lietuvių": [
+                { name: `Filmai.in`, url: `https://filmai.in/`, desc: `` }, /* 11/23 新增 43u */
+                { name: `Kinogo.ec`, url: `https://kinogo.ec/`, desc: `` }, /* 11/23 新增 19u */
+                { name: `SmotretTV`, url: `https://smotrettv.net/`, desc: `` }, /* 11/23 新增 17u */
+                { name: `Smotret-Online`, url: `https://smotret-online.tv/`, desc: `` }, /* 11/23 新增 5u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 0u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Catalan-català": [
                 { name: `Gnula`, url: `https://gnula.se/`, desc: `` },
                 { name: `Cinemania`, url: `https://cinemania.cc/`, desc: `` },
-                { name: `3Cat`, url: `https://www.3cat.cat/3cat/`, desc: `` },
-                { name: `IB3`, url: `https://ib3.org/televisio`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 139u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 58u */
             ],
             "Khmer-ខ្មែរ": [
-                { name: `Phumikhmer`, url: `https://phumikhmer.vip/`, desc: `` }, /* 32v/2u 10.7 */
+                { name: `Phumikhmer`, url: `https://phumikhmer.vip/`, desc: `` },
                 { name: `KissKH`, url: `https://kisskh.org/`, desc: `` },
                 { name: `KhFullHD`, url: `https://khfullhd.co/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 114u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
+            ],
+            "Myanmar-မြန်မာ": [
+                { name: `FMP Live`, url: `https://fmp.live/`, desc: `` }, /* 11/23 新增 43u */
+                { name: `Bioscope App`, url: `https://bioscopeapp.com/`, desc: `` }, /* 11/23 新增 12u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 0u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Albanian-shqiptar": [
-                { name: `Filma24 Stream`, url: `https://filma24.stream/`, desc: `` }, /* 401v 10.7 */
-                { name: `Filmatori`, url: `https://filmatori.io/`, desc: `` }, /* 85v/12u 10.7 */
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `Filma24 Stream`, url: `https://filma24.stream/`, desc: `` },
+                { name: `Filmatori`, url: `https://filmatori.io/`, desc: `` },
+                { name: `AlbDizi`, url: `https://albdizi.online/`, desc: `` }, /* 11/23 新增 19u */
+                { name: `Videoteka`, url: `https://videoteka.info/`, desc: `` }, /* 11/23 新增 9u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 52u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Pashto-پښتو": [
                 { name: `PakStream`, url: `https://pakstream.com/`, desc: `` },
-                { name: `ARY Digital`, url: `https://www.arydigital.tv/`, desc: `` },
-                { name: `DARYA`, url: `https://www.darya.net/#!/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `Tamashaweb`, url: `https://tamashaweb.com/`, desc: `` }, /* 11/23 新增 177u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 1,468u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 122u */
             ],
             "Armenian-հայկ": [
-                { name: `Armflix`, url: `https://www.armflix.com/browse`, desc: `` }, /* 353 visits */
+                { name: `Armflix`, url: `https://www.armflix.com/browse`, desc: `` },
                 { name: `MEROJAX`, url: `https://merojax.net/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 0u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Azerbaijani-Azərbaycan": [
-                { name: `Filmizle`, url: `https://filmizle.az/`, desc: `` },
                 { name: `Kinozal`, url: `https://kinozal.az/`, desc: `` },
                 { name: `Metaflix`, url: `https://metaflix.az/`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `Yoda.az`, url: `https://yoda.az/`, desc: `` }, /* 11/23 新增 3u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 101u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 13u */
             ],
             "Finnish-suomi": [
-                { name: `DreamFilm`, url: `https://dreamfilm.se/`, desc: `` }, /* 11.9 换域 */
-                { name: `Ruutu`, url: `https://www.ruutu.fi/`, desc: `` },
-                { name: `Yle Areena`, url: `https://areena.yle.fi/tv`, desc: `` },
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `DreamFilm`, url: `https://dreamfilm.se/`, desc: `` },
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 9u */
+                { name: `Yle Areena`, url: `https://areena.yle.fi/tv`, desc: `` }, /* 正版保留 6u */
             ],
             "Mongolian-Монгол": [
-                { name: `LoloKino`, url: `https://lolokino.buzz/`, desc: `` }, /* 11.10 蒙古 1,558u 蒙文字幕；站内 bizbet 赌博横幅广告 */
-                { name: `WOWKino`, url: `https://wowkino.beer/`, desc: `` }, /* 11.10 蒙古 567u；详情页在 wowkino.chat，.baby 同站 */
-                { name: `Nicekino`, url: `https://nicekino.fan/`, desc: `` }, /* 11.10 蒙古 28u；DooPlay 站内播放器 */
-                { name: `Kinomn`, url: `https://kinomn.com/`, desc: `` }, /* 11.10 蒙语配音；DooPlay 播放器，部分需注册 */
-                { name: `Monplay`, url: `https://monplay.net/`, desc: `` }, /* 11.10 蒙语字幕；plyr 播放器实测在位 */
-                { name: `Showbox`, url: `https://showbox.mn/`, desc: `` }, /* 11.10 蒙古本地 OTT，免费+付费混合，需注册 */
-                { name: `Монгол ТВ`, url: `https://mongoltv.mn/`, desc: `` }, /* 11.10 蒙古电视台官网点播 */
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `LoloKino`, url: `https://lolokino.buzz/`, desc: `` },
+                { name: `WOWKino`, url: `https://wowkino.beer/`, desc: `` },
+                { name: `Nicekino`, url: `https://nicekino.fan/`, desc: `` },
+                { name: `Kinomn`, url: `https://kinomn.com/`, desc: `` },
+                { name: `Monplay`, url: `https://monplay.net/`, desc: `` },
+                { name: `Anideska`, url: `https://anideska.com/`, desc: `` }, /* 11/23 新增 1,049u */
+                { name: `LookTV`, url: `https://looktv.mn/`, desc: `` }, /* 11/23 新增 947u */
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 1,015u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
             "Georgian-ქართული": [
-                { name: `MyKadri`, url: `https://mykadri.tv/`, desc: `` }, /* 11.10 格鲁吉亚 331u；Cloudflare 防护页 */
-                { name: `GE.Movie`, url: `https://gemovie.tv/`, desc: `` }, /* 11.10 格鲁吉亚 239u（ge.movie 同站） */
-                { name: `Croconet`, url: `https://croconet.cam/`, desc: `` }, /* 11.10 格鲁吉亚 26u 格语影视 */
-                { name: `Geosaitebi`, url: `https://geosaitebi.tv/`, desc: `` }, /* 11.10 格语电影剧集 */
-                { name: `Kinolab`, url: `https://kinolab.cc/`, desc: `` }, /* 11.10 格鲁吉亚 44u；Cloudflare 防护页 */
-                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` },
-                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` },
-                { name: `Amazon Prime Video`, url: `https://www.primevideo.com/`, desc: `` }
+                { name: `MyKadri`, url: `https://mykadri.tv/`, desc: `` },
+                { name: `GE.Movie`, url: `https://gemovie.tv/`, desc: `` },
+                { name: `Croconet`, url: `https://croconet.cam/`, desc: `` },
+                { name: `Geosaitebi`, url: `https://geosaitebi.tv/`, desc: `` },
+                { name: `Kinolab`, url: `https://kinolab.cc/`, desc: `` },
+                { name: `YouTube`, url: `https://www.youtube.com/`, desc: `` }, /* 正版保留 142u */
+                { name: `Netflix`, url: `https://www.netflix.com/`, desc: `` }, /* 正版保留 0u */
             ],
         };
 
@@ -831,645 +769,4 @@
             "Bengali-বাংলা": "fas fa-language",
             "Tamil - தமிழ்": "fas fa-language",
             "Sinhala-සිංහල": "fas fa-language",
-            "Pakistan": "fas fa-language",
-            "Chinese-中文": "fas fa-language",
-            "Ukraine-Україна": "fas fa-language",
-            "Philippines": "fas fa-language",
-            "Turkish-Türkçe": "fas fa-language",
-            "Vietnamese-Tiếng Việt": "fas fa-language",
-            "Korean-한국어": "fas fa-language",
-            "Japanese-日本語": "fas fa-language",
-            "French-Français": "fas fa-language",
-            "German-Deutsch": "fas fa-language",
-            "Italian-Italiano": "fas fa-language",
-            "Polish-Polski": "fas fa-language",
-            "Hindī - हिन्दी": "fas fa-language",
-            "Hungarian-magyar": "fas fa-language",
-            "Bulgarian-български": "fas fa-language",
-            "Dutch - Nederlands": "fas fa-language",
-            "Romanian - Română": "fas fa-language",
-            "Croatian - Hrvatski": "fas fa-language",
-            "Swedish-Svenska": "fas fa-language",
-            "Slovak-slovenský": "fas fa-language",
-            "Danish - dansk": "fas fa-language",
-            "Afrikaans-Afrikaans": "fas fa-language",
-            "Uzbek-o'zbek": "fas fa-language",
-            "Persian-فارسی": "fas fa-language",
-            "Galician-galego": "fas fa-language",
-            "Hebrew-עִברִית": "fas fa-language",
-            "Czech-Čeština": "fas fa-language",
-            "Greek-ελληνικά": "fas fa-language",
-            "Norwegian-norsk": "fas fa-language",
-            "Catalan-català": "fas fa-language",
-            "Khmer-ខ្មែរ": "fas fa-language",
-            "Albanian-shqiptar": "fas fa-language",
-            "Pashto-پښتو": "fas fa-language",
-            "Armenian-հայկ": "fas fa-language",
-            "Azerbaijani-Azərbaycan": "fas fa-language",
-            "Finnish-suomi": "fas fa-language",
-            "Mongolian-Монгол": "fas fa-language",
-            "Georgian-ქართული": "fas fa-language",
-            "default": "fas fa-folder"
-        };
-
-        const categorySlugs = {
-            "sport": "Sport",
-            "global": "Global",
-            "guide": "Streaming Site Guide",
-            "en": "English",
-            "es": "Spanish-Español",
-            "in": "India",
-            "ar": "Arabic-اَلْعَرَبِيَّةُ",
-            "id": "Bahasa Indonesia",
-            "th": "Thailand-ภาษาไทย",
-            "ru": "Russian-Русский",
-            "pt": "Portuguese-Português",
-            "pt-sport": "Portuguese Sport-Português esporte",
-            "ms": "Malay - Melayu",
-            "bn": "Bengali-বাংলা",
-            "ta": "Tamil - தமிழ்",
-            "si": "Sinhala-සිංහල",
-            "pk": "Pakistan",
-            "zh": "Chinese-中文",
-            "ua": "Ukraine-Україна",
-            "ph": "Philippines",
-            "tr": "Turkish-Türkçe",
-            "vi": "Vietnamese-Tiếng Việt",
-            "ko": "Korean-한국어",
-            "ja": "Japanese-日本語",
-            "fr": "French-Français",
-            "de": "German-Deutsch",
-            "it": "Italian-Italiano",
-            "pl": "Polish-Polski",
-            "hi": "Hindī - हिन्दी",
-            "hu": "Hungarian-magyar",
-            "bg": "Bulgarian-български",
-            "nl": "Dutch - Nederlands",
-            "ro": "Romanian - Română",
-            "hr": "Croatian - Hrvatski",
-            "sv": "Swedish-Svenska",
-            "sk": "Slovak-slovenský",
-            "da": "Danish - dansk",
-            "af": "Afrikaans-Afrikaans",
-            "uz": "Uzbek-o'zbek",
-            "fa": "Persian-فارسی",
-            "gl": "Galician-galego",
-            "he": "Hebrew-עִברִית",
-            "cs": "Czech-Čeština",
-            "el": "Greek-ελληνικά",
-            "no": "Norwegian-norsk",
-            "ca": "Catalan-català",
-            "km": "Khmer-ខ្មែរ",
-            "sq": "Albanian-shqiptar",
-            "ps": "Pashto-پښتو",
-            "hy": "Armenian-հայկ",
-            "az": "Azerbaijani-Azərbaycan",
-            "fi": "Finnish-suomi",
-            "mn": "Mongolian-Монгол",
-            "ka": "Georgian-ქართული"
-        };
-
-        // Generate sidebar menu
-        function generateSidebar() {
-            const menu = document.getElementById('sidebar-menu');
-            let index = 0;
-            for (const category in siteData) {
-                const li = document.createElement('li');
-                const a = document.createElement('a');
-                a.href = `#section-${index}`;
-                a.className = 'smooth';
-                a.setAttribute('tabindex', __pageNavAware ? '-1' : '0');
-                a.setAttribute('data-zone', 'category');
-                a.setAttribute('data-category', category);
-                a.innerHTML = `<i class="${categoryIcons[category] || categoryIcons.default}"></i><span>${category}</span>`;
-                li.appendChild(a);
-                menu.appendChild(li);
-                index++;
-            }
-        }
-
-        // Generate main content
-        function generateContent() {
-            const content = document.getElementById('main-content');
-            let index = 0;
-            for (const category in siteData) {
-                const header = document.createElement('div');
-                header.className = 'section-header';
-                header.id = `section-${index}`;
-                header.innerHTML = `
-                    <i class="${categoryIcons[category] || categoryIcons.default}"></i>
-                    <h4>${category}</h4>
-                `;
-                content.appendChild(header);
-
-                const row = document.createElement('div');
-                row.className = 'row g-3 overflow-hidden';
-
-                const linkTarget = __pageNavAware ? '' : 'target="_blank"';
-                const linkTabindex = __pageNavAware ? '-1' : '0';
-
-                siteData[category].forEach(site => {
-                    const col = document.createElement('div');
-                    col.className = 'col-sm-6 col-md-4 col-lg-3';
-
-                    const faviconUrl = `https://www.google.com/s2/favicons?domain=${encodeURIComponent(site.url)}&sz=64`;
-                    const faviconUrl2 = `https://icons.duckduckgo.com/ip3/${new URL(site.url).hostname}.ico`;
-                    
-                    // Generate a deterministic color from site name
-                    const colors = ['#e53935','#d81b60','#8e24aa','#5e35b1','#3949ab','#1e88e5','#039be5','#00acc1','#00897b','#43a047','#7cb342','#c0ca33','#fdd835','#ffb300','#fb8c00','#f4511e'];
-                    let hash = 0;
-                    for (let c = 0; c < site.name.length; c++) hash = ((hash << 5) - hash + site.name.charCodeAt(c)) | 0;
-                    const avatarColor = colors[Math.abs(hash) % colors.length];
-                    const firstChar = site.name.replace(/^[^a-zA-Z\u4e00-\u9fff\u0600-\u06ff\u0900-\u097f\u0a80-\u0aff\u0b80-\u0bff\u0d80-\u0dff\u1780-\u17ff\u0530-\u058f]/, '').charAt(0) || site.name.charAt(0);
-                    
-                    col.innerHTML = `
-                        <div class="site-card">
-                            <a href="${site.url}" ${linkTarget} rel="noopener noreferrer" tabindex="${linkTabindex}" data-zone="site">
-                                <div class="icon">
-                                    <img src="${faviconUrl}" alt="" onerror="this.src='${faviconUrl2}'; this.onerror=function(){this.style.display='none';this.parentElement.innerHTML='<div class=\\'letter-avatar\\' style=\\'background:${avatarColor}\\'>${firstChar}</div>'}">
-                                </div>
-                                <div class="info">
-                                    <div class="title">${site.name}</div>
-                                    <div class="desc">${site.desc || ''}</div>
-                                </div>
-                            </a>
-                        </div>
-                    `;
-                    row.appendChild(col);
-                });
-
-                content.appendChild(row);
-                index++;
-            }
-        }
-
-        // Toggle sidebar for mobile
-        function toggleSidebar() {
-            document.getElementById('sidebar').classList.toggle('active');
-        }
-
-        // Smooth scroll
-        document.addEventListener('click', function(e) {
-            if (e.target.closest('a.smooth')) {
-                e.preventDefault();
-                const targetId = e.target.closest('a.smooth').getAttribute('href');
-                const targetElement = document.querySelector(targetId);
-                if (targetElement) {
-                    targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                    if (window.innerWidth <= 768) {
-                        document.getElementById('sidebar').classList.remove('active');
-                    }
-                }
-            }
-        });
-
-        // Deep-link
-        function scrollToSectionFromUrl() {
-            const params = new URLSearchParams(location.search);
-            for (const key of params.keys()) {
-                const category = categorySlugs[key.toLowerCase()];
-                if (!category) continue;
-                const index = Object.keys(siteData).indexOf(category);
-                if (index === -1) continue;
-                const target = document.getElementById('section-' + index);
-                if (target) {
-                    target.scrollIntoView({ block: 'start' });
-                    return;
-                }
-            }
-        }
-
-        // Initialize
-        document.addEventListener('DOMContentLoaded', function() {
-            __pageNavAware = isAppPageNavAware();
-            if (__pageNavAware) {
-                document.documentElement.classList.add('tv-pagenav');
-            }
-            generateSidebar();
-            generateContent();
-            scrollToSectionFromUrl();
-            if (__pageNavAware) {
-                requestNativePageNavigationMode();
-            }
-            initTvNavigation();
-        });
-
-        function requestNativePageNavigationMode() {
-            var payload = JSON.stringify({
-                runtimeId: 'free_streaming_websites',
-                state: 'mounted',
-                host: location.hostname || 'odin-browser.github.io',
-                createdAt: Date.now()
-            });
-            var requestMode = function() {
-                try {
-                    if (window.NaviSwitch && typeof window.NaviSwitch.setPageNavMode === 'function') {
-                        window.NaviSwitch.setPageNavMode();
-                    }
-                } catch (e) {}
-                try {
-                    if (window.AndroidJSInterface && typeof window.AndroidJSInterface.postMessage === 'function') {
-                        window.AndroidJSInterface.postMessage('watch_mode_state', payload);
-                    }
-                } catch (e) {}
-            };
-            requestMode();
-            setTimeout(requestMode, 150);
-            setTimeout(requestMode, 600);
-        }
-
-        // ============================================================
-        // TV Remote Navigation (UP/DOWN/LEFT/RIGHT/OK + mouse compat)
-        // ============================================================
-        function initTvNavigation() {
-            const NAV_KEYS = new Set(['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Enter', ' ']);
-            let tvMode = false;
-            let currentFocused = null;
-            let lastFocusedKey = null;
-            let pendingNavDir = null;
-            let pendingNavFrame = 0;
-            const itemCache = { all: null, category: null, site: null };
-
-            function getItems(zone) {
-                if (__pageNavAware) {
-                    var key = zone || 'all';
-                    if (itemCache[key]) return itemCache[key];
-                    var sel1 = zone ? 'a[data-zone="' + zone + '"]' : 'a[data-zone]';
-                    itemCache[key] = Array.from(document.querySelectorAll(sel1)).filter(function (el) {
-                        var r = getRect(el);
-                        return r && r.width > 0 && r.height > 0;
-                    });
-                    return itemCache[key];
-                }
-                var sel = zone ? 'a[data-zone="' + zone + '"]' : 'a[data-zone]';
-                return Array.from(document.querySelectorAll(sel)).filter(function (el) {
-                    var r = getRect(el);
-                    return r && r.width > 0 && r.height > 0;
-                });
-            }
-
-            function invalidateItemCache() {
-                itemCache.all = null;
-                itemCache.category = null;
-                itemCache.site = null;
-            }
-
-            function getRect(el) {
-                if (!el) return null;
-                try {
-                    var r = el.getBoundingClientRect();
-                    if (r.width < 1 || r.height < 1) return null;
-                    return r;
-                } catch (e) { return null; }
-            }
-
-            function getCenter(el) {
-                var r = getRect(el);
-                if (!r) return { x: 0, y: 0 };
-                return { x: r.left + r.width / 2, y: r.top + r.height / 2 };
-            }
-
-            function setTvNavActive(active) {
-                if (!document.body) return;
-                document.body.classList.toggle('tv-nav-active', !!active);
-            }
-
-            function clearFocus() {
-                var el = currentFocused || document.querySelector('.tv-focused');
-                if (el) el.classList.remove('tv-focused');
-                currentFocused = null;
-            }
-
-            function setFocus(el) {
-                if (!el) return;
-                if (__pageNavAware) {
-                    if (currentFocused === el) {
-                        if (!el.classList.contains('tv-focused')) el.classList.add('tv-focused');
-                        scrollIntoViewCustom(el);
-                        return;
-                    }
-                    var stale = currentFocused || document.querySelector('.tv-focused');
-                    if (stale && stale !== el) stale.classList.remove('tv-focused');
-                    currentFocused = el;
-                    if (!el.classList.contains('tv-focused')) el.classList.add('tv-focused');
-                    scrollIntoViewCustom(el);
-                    return;
-                }
-                clearFocus();
-                el.classList.add('tv-focused');
-                try { el.focus({ preventScroll: true }); } catch (e) {}
-                try { el.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch (e) {}
-            }
-
-            function getCurrentFocused() {
-                if (__pageNavAware) {
-                    if (currentFocused && document.documentElement.contains(currentFocused)) {
-                        return currentFocused;
-                    }
-                    currentFocused = document.querySelector('.tv-focused');
-                    return currentFocused;
-                }
-                return document.querySelector('.tv-focused');
-            }
-
-            function scrollIntoViewCustom(el) {
-                if (!__pageNavAware) {
-                    try { el.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch (e) {}
-                    return;
-                }
-                var DOWN_RATIO = 0.60;
-                var UP_RATIO = 0.25;
-                var PADDING = 10;
-                var sidebarParent = el.closest('.sidebar');
-                var mainParent = el.closest('.main-content');
-                var container = null;
-                if (sidebarParent && sidebarParent.scrollHeight > sidebarParent.clientHeight + 1) {
-                    container = sidebarParent;
-                } else if (mainParent && mainParent.scrollHeight > mainParent.clientHeight + 1) {
-                    container = mainParent;
-                }
-                var isManagedContainer = !!container;
-                var elRect = el.getBoundingClientRect();
-                var containerHeight, containerTop, scrollTop, scrollHeight;
-                if (isManagedContainer) {
-                    var cRect = container.getBoundingClientRect();
-                    containerHeight = cRect.height;
-                    containerTop = cRect.top;
-                    scrollTop = container.scrollTop;
-                    scrollHeight = container.scrollHeight;
-                } else {
-                    containerHeight = window.innerHeight;
-                    containerTop = 0;
-                    scrollTop = window.scrollY || document.documentElement.scrollTop;
-                    scrollHeight = document.documentElement.scrollHeight;
-                }
-                var elTopInContent = elRect.top - containerTop + scrollTop;
-                var elBottomInContent = elTopInContent + elRect.height;
-                var sweetBottom = scrollTop + containerHeight * DOWN_RATIO;
-                var sweetTop = scrollTop + containerHeight * UP_RATIO;
-                var newScrollTop = scrollTop;
-                if (elBottomInContent + PADDING > sweetBottom) {
-                    newScrollTop = elBottomInContent + PADDING - containerHeight * DOWN_RATIO;
-                } else if (elTopInContent - PADDING < sweetTop) {
-                    newScrollTop = elTopInContent - PADDING - containerHeight * UP_RATIO;
-                }
-                var maxScroll = Math.max(0, scrollHeight - containerHeight);
-                newScrollTop = Math.max(0, Math.min(newScrollTop, maxScroll));
-                if (Math.abs(newScrollTop - scrollTop) < 1) return;
-                if (isManagedContainer) {
-                    container.scrollTop = newScrollTop;
-                } else {
-                    window.scrollTo(0, newScrollTop);
-                }
-            }
-
-            function focusInitialCategory() {
-                if (getCurrentFocused()) return;
-                var target = getItems('category')[0] || getItems()[0];
-                if (!target) return;
-                tvMode = true;
-                setTvNavActive(true);
-                setFocus(target);
-            }
-
-            function scheduleInitialFocus() {
-                try {
-                    requestAnimationFrame(focusInitialCategory);
-                } catch (e) {
-                    setTimeout(focusInitialCategory, 0);
-                }
-                setTimeout(focusInitialCategory, 120);
-            }
-
-            function restoreLastFocusOrFirst() {
-                if (getCurrentFocused()) return;
-                var target = null;
-                if (lastFocusedKey) {
-                    var sites = getItems('site');
-                    for (var i = 0; i < sites.length; i++) {
-                        if (sites[i].href === lastFocusedKey) { target = sites[i]; break; }
-                    }
-                }
-                if (!target) target = getItems('category')[0] || getItems()[0];
-                if (!target) return;
-                tvMode = true;
-                setTvNavActive(true);
-                setFocus(target);
-            }
-
-            function overlap(aStart, aEnd, bStart, bEnd) {
-                return Math.max(0, Math.min(aEnd, bEnd) - Math.max(aStart, bStart));
-            }
-
-            function scoreCandidate(curCenter, curRect, cCenter, cRect, dir) {
-                var dx = cCenter.x - curCenter.x;
-                var dy = cCenter.y - curCenter.y;
-                var hOverlap = overlap(curRect.left, curRect.right, cRect.left, cRect.right);
-                var vOverlap = overlap(curRect.top, curRect.bottom, cRect.top, cRect.bottom);
-                var minAxis = 8;
-                if (dir === 'UP') {
-                    if (dy >= -minAxis) return Infinity;
-                    return Math.abs(dy) * 8 + Math.abs(dx) + (hOverlap > 0 ? 0 : Math.abs(dx) * 2);
-                }
-                if (dir === 'DOWN') {
-                    if (dy <= minAxis) return Infinity;
-                    return Math.abs(dy) * 8 + Math.abs(dx) + (hOverlap > 0 ? 0 : Math.abs(dx) * 2);
-                }
-                if (dir === 'LEFT') {
-                    if (dx >= -minAxis) return Infinity;
-                    return Math.abs(dx) * 8 + Math.abs(dy) + (vOverlap > 0 ? 0 : Math.abs(dy) * 2);
-                }
-                if (dir === 'RIGHT') {
-                    if (dx <= minAxis) return Infinity;
-                    return Math.abs(dx) * 8 + Math.abs(dy) + (vOverlap > 0 ? 0 : Math.abs(dy) * 2);
-                }
-                return Infinity;
-            }
-
-            function findTarget(candidates, current, dir) {
-                var curCenter = getCenter(current);
-                var curRect = getRect(current);
-                if (!curRect) return null;
-                var scored = [];
-                for (var i = 0; i < candidates.length; i++) {
-                    var c = candidates[i];
-                    if (c === current) continue;
-                    var cRect = getRect(c);
-                    if (!cRect) continue;
-                    var s = scoreCandidate(curCenter, curRect, getCenter(c), cRect, dir);
-                    if (s < Infinity) scored.push({ el: c, score: s });
-                }
-                scored.sort(function (a, b) { return a.score - b.score; });
-                return scored.length > 0 ? scored[0].el : null;
-            }
-
-            var DIR_MAP = { ArrowUp: 'UP', ArrowDown: 'DOWN', ArrowLeft: 'LEFT', ArrowRight: 'RIGHT' };
-
-            function navigate(current, dir) {
-                var zone = current.getAttribute('data-zone');
-                var target = null;
-                if (zone === 'category') {
-                    if (dir === 'LEFT') return true;
-                    if (dir === 'RIGHT') {
-                        target = findTarget(getItems('site'), current, 'RIGHT');
-                    } else {
-                        target = findTarget(getItems('category'), current, dir);
-                    }
-                } else if (zone === 'site') {
-                    if (dir === 'LEFT') {
-                        target = findTarget(getItems('site'), current, 'LEFT')
-                              || findTarget(getItems('category'), current, 'LEFT');
-                    } else if (dir === 'RIGHT') {
-                        target = findTarget(getItems('site'), current, 'RIGHT');
-                    } else {
-                        target = findTarget(getItems('site'), current, dir);
-                    }
-                }
-                if (target) {
-                    setFocus(target);
-                } else if (__pageNavAware && dir === 'UP') {
-                    requestToolbarHandoff(current);
-                }
-                return true;
-            }
-
-            var lastToolbarHandoffAt = 0;
-            function requestToolbarHandoff(currentEl) {
-                if (!__pageNavAware) return;
-                if (!window.NaviSwitch || typeof window.NaviSwitch.requestNavBarFocus !== 'function') return;
-                var now = Date.now();
-                if (now - lastToolbarHandoffAt < 500) return;
-                lastToolbarHandoffAt = now;
-                var rect = getRect(currentEl) || { left: window.innerWidth / 2, width: 0 };
-                var centerX = rect.left + rect.width / 2;
-                var payload = {
-                    site: 'free_streaming_websites',
-                    handoffToken: 'fsw-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 8),
-                    routeKey: (location.pathname || '') + (location.search || '') + (location.hash || ''),
-                    xRatio: Math.max(0, Math.min(1, centerX / Math.max(1, window.innerWidth))),
-                    zone: 'catalog-top',
-                    timestamp: now
-                };
-                try { window.NaviSwitch.requestNavBarFocus(JSON.stringify(payload)); } catch (e) {}
-            }
-
-            if (__pageNavAware) {
-                window.__TV_PAGE_NAV_BRIDGE__ = {
-                    restoreFromToolbar: function(handoffToken, routeKey) {
-                        var target = getCurrentFocused() || getItems('category')[0] || getItems()[0];
-                        if (!target) return false;
-                        setFocus(target);
-                        return true;
-                    },
-                    restoreAfterBrowserChrome: function(reason) {
-                        var target = getCurrentFocused() || getItems('category')[0] || getItems()[0];
-                        if (!target) return false;
-                        setFocus(target);
-                        return true;
-                    },
-                    clearSession: function() { return true; }
-                };
-            }
-
-            function runDirectionalNavigation(dir) {
-                var current = getCurrentFocused();
-                if (!current) {
-                    var items = getItems('category');
-                    if (items.length > 0) setFocus(items[0]);
-                    return;
-                }
-                navigate(current, dir);
-            }
-
-            function scheduleDirectionalNavigation(dir) {
-                pendingNavDir = dir;
-                if (pendingNavFrame) return;
-                pendingNavFrame = requestAnimationFrame(function() {
-                    var nextDir = pendingNavDir;
-                    pendingNavFrame = 0;
-                    pendingNavDir = null;
-                    if (nextDir) runDirectionalNavigation(nextDir);
-                });
-            }
-
-            function activateSiteLink(link) {
-                if (!link || !link.href) return;
-                lastFocusedKey = link.href;
-                try { window.location.assign(link.href); }
-                catch (e) { window.location.href = link.href; }
-            }
-
-            document.addEventListener('keydown', function (e) {
-                if (!NAV_KEYS.has(e.key)) return;
-                if (__pageNavAware) {
-                    e.preventDefault();
-                    e.stopPropagation();
-                    if (typeof e.stopImmediatePropagation === 'function') e.stopImmediatePropagation();
-                    tvMode = true;
-                    setTvNavActive(true);
-                    var dirA = DIR_MAP[e.key];
-                    if (dirA) {
-                        if (e.repeat) scheduleDirectionalNavigation(dirA);
-                        else runDirectionalNavigation(dirA);
-                        return;
-                    }
-                    var currentA = getCurrentFocused();
-                    if (!currentA) {
-                        var itemsA = getItems('category');
-                        if (itemsA.length > 0) setFocus(itemsA[0]);
-                        return;
-                    }
-                    if (e.key === 'Enter' || e.key === ' ') {
-                        if (currentA.getAttribute('data-zone') === 'site') {
-                            activateSiteLink(currentA);
-                        } else {
-                            currentA.click();
-                        }
-                    }
-                    return;
-                }
-                tvMode = true;
-                var current = getCurrentFocused();
-                var dir = DIR_MAP[e.key];
-                if (!current) {
-                    var items = getItems('category');
-                    if (items.length > 0) setFocus(items[0]);
-                    e.preventDefault();
-                    return;
-                }
-                if (dir) {
-                    navigate(current, dir);
-                    e.preventDefault();
-                    e.stopPropagation();
-                } else if (e.key === 'Enter' || e.key === ' ') {
-                    if (current.getAttribute('data-zone') === 'site') {
-                        window.open(current.href, '_blank', 'noopener');
-                    } else {
-                        current.click();
-                    }
-                    e.preventDefault();
-                    e.stopPropagation();
-                }
-            }, true);
-
-            document.addEventListener('mousedown', function () {
-                if (tvMode) {
-                    tvMode = false;
-                    if (__pageNavAware) setTvNavActive(false);
-                    clearFocus();
-                }
-            });
-
-            if (__pageNavAware) {
-                window.addEventListener('resize', invalidateItemCache);
-                window.addEventListener('pageshow', function() {
-                    requestNativePageNavigationMode();
-                    invalidateItemCache();
-                    restoreLastFocusOrFirst();
-                });
-                scheduleInitialFocus();
-            }
-        }
-    </script>
-</body>
-</html>
+            "Paki
